@@ -1,0 +1,57 @@
+Content-Type: multipart/alternative;
+ boundary="===============7190420038403028180=="
+MIME-Version: 1.0
+Subject: New Admission Enquiry [CSC-ADM-0001]: Vignesh - HDCA - Honours
+ Diploma in
+ Computer Applications
+From: CSC Computer Eduaction <noreply@cscinstitute.in>
+To: csccomputereducationudt@gmail.com
+Reply-To: csccomputereducationudt@gmail.com
+Date: Fri, 04 Dec 2026 07:17:06 -0000
+Message-ID: <179636862654.10564.13537309003828062176@DESKTOP-MF5ROGN>
+
+--===============7190420038403028180==
+Content-Type: text/plain; charset="utf-8"
+MIME-Version: 1.0
+Content-Transfer-Encoding: 7bit
+
+New Admission Enquiry Received (CSC-ADM-0001)
+================================================
+Student Name     : Vignesh
+Email            : csccomputereducationudt@gmail.com
+Phone            : 9787660222
+Interested Course: HDCA - Honours Diploma in Computer Applications
+Preferred Batch  : Morning (8:00 AM - 11:00 AM)
+Qualification    : BA
+Message          : Send Detail
+
+--===============7190420038403028180==
+Content-Type: text/html; charset="utf-8"
+MIME-Version: 1.0
+Content-Transfer-Encoding: 7bit
+
+
+    <div style="font-family: 'Segoe UI', Arial, sans-serif; max-width: 620px; margin: 0 auto; border: 1px solid #dbeafe; border-radius: 12px; overflow: hidden; background: #ffffff;">
+      <div style="background: linear-gradient(135deg, #0a2463, #1d6ff2); color: #ffffff; padding: 24px 28px;">
+        <h2 style="margin: 0; font-size: 20px;">CSC Computer Eduaction</h2>
+        <p style="margin: 6px 0 0; opacity: 0.9; font-size: 14px;">New Admission Enquiry &bull; Reference CSC-ADM-0001</p>
+      </div>
+      <div style="padding: 24px 28px; color: #1e293b;">
+        <table style="width: 100%; border-collapse: collapse; font-size: 14px;">
+          <tr><td style="padding: 8px 0; color: #64748b; width: 160px;">Student Name</td><td style="padding: 8px 0; font-weight: 600;">Vignesh</td></tr>
+          <tr><td style="padding: 8px 0; color: #64748b;">Email Address</td><td style="padding: 8px 0;">csccomputereducationudt@gmail.com</td></tr>
+          <tr><td style="padding: 8px 0; color: #64748b;">Phone Number</td><td style="padding: 8px 0; font-weight: 600; color: #0b4fd6;">9787660222</td></tr>
+          <tr><td style="padding: 8px 0; color: #64748b;">Selected Course</td><td style="padding: 8px 0; font-weight: 600;">HDCA - Honours Diploma in Computer Applications</td></tr>
+          <tr><td style="padding: 8px 0; color: #64748b;">Preferred Batch</td><td style="padding: 8px 0;">Morning (8:00 AM - 11:00 AM)</td></tr>
+          <tr><td style="padding: 8px 0; color: #64748b;">Qualification</td><td style="padding: 8px 0;">BA</td></tr>
+        </table>
+        <div style="margin-top: 16px; padding: 14px; background: #f0f6ff; border-left: 4px solid #1d6ff2; border-radius: 6px;">
+          <strong style="font-size: 13px; color: #0a2463;">Student Message:</strong>
+          <p style="margin: 6px 0 0; font-size: 14px; color: #334155;">Send Detail</p>
+        </div>
+      </div>
+    </div>
+    
+--===============7190420038403028180==--
+
+-------------------------------------------------------------------------------
