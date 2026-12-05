@@ -14,3 +14,16 @@ beautifulsoup4
 deep-translator
 requests
 Pillow
+
+Django
+djangorestframework
+django-cors-headers
+dj-database-url
+psycopg[binary]
+gunicorn
+whitenoise
+python-dotenv
+requests
+beautifulsoup4
+deep-translator
+Pillow
